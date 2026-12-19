@@ -2,7 +2,8 @@ import telebot
 from telebot.types import InlineKeyboardMarkup, InlineKeyboardButton
 
 # ضع التوكن الخاص ببوتك من @BotFather هنا
-TOKEN = "YOUR_BOT_TOKEN_HERE"
+TOKEN = "9107360136:AAH-w9KSkRPVrIpQqPThZojh8di5B61VA-I"
+
 bot = telebot.TeleBot(TOKEN)
 
 # ضع الأكواد أو السكريبتات الخاصة بكل خيار هنا
